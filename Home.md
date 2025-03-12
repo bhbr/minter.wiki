@@ -1,6 +1,6 @@
 # Welcome to the minter wiki!
 
-Minter (INTERactice Math) is an API for creating all kinds of visual objects that can be manipulated and that can interact with each other. Its primary purpose are applets for illustrating concepts from maths and physics. New applets ("mobjects" of "math objects") can be created in code, but also modified and linked together at runtime for further exploration.
+Minter (INTERactice Math) is an API for creating all kinds of visual objects that can be manipulated and that can interact with each other. Its primary purpose are applets for illustrating concepts from maths and physics. New applets ("mobjects" or "math objects") can be created in code, but also modified and linked together at runtime for further exploration.
 
 # Platforms
 
