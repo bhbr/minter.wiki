@@ -18,6 +18,7 @@ As you open Tabula on iPad, you see an infinite canvas (a "paper") and a vertica
 # API
 
 * [[Board]]
+* [[ExtendedObject]]
 * [[Mobject]]
 * [[Paper]]
 * [[SidebarButton]]
